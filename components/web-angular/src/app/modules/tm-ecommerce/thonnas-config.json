@@ -1,0 +1,31 @@
+{
+  "config": {
+    "default": {
+      "host": "localhost",
+      "port": 9000,
+      "apiBaseUrl": "http://localhost:9000",
+      "channel": "web"
+    }
+  },
+  "imports": [
+    {
+      "name": "API_MEDUSA_EXTERNAL_HOST",
+      "provider": { "key": "api-medusa" },
+      "path": "host",
+      "description": "Browser-reachable Medusa host (never api-medusa Docker DNS)."
+    },
+    {
+      "name": "API_MEDUSA_EXTERNAL_PORT",
+      "provider": { "key": "api-medusa" },
+      "path": "port",
+      "description": "Browser-reachable Medusa port."
+    },
+    {
+      "name": "API_MEDUSA_EXTERNAL_URL",
+      "provider": { "key": "api-medusa" },
+      "path": "apiBaseUrl",
+      "description": "Browser-reachable Medusa origin for /store/ecommerce."
+    }
+  ],
+  "exports": []
+}
